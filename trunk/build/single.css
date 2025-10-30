@@ -1,0 +1,76 @@
+
+/* Single Document Sidebar */
+.single-documents ul.sd-menu {	
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.single-documents ul.sd-menu > li {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 1em;
+}
+
+.single-documents ul.sd-menu > li a {
+	color: var(--simpledocs-link-color);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-weight: 600;
+}
+
+.single-documents ul.sd-menu > li a:hover {
+    color: var(--simpledocs-accent-color);
+}
+
+.single-documents ul.sd-menu > li a span {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--simpledocs-border-color);
+	border-radius: 3px;
+	font-size: 0.75em;
+	font-weight: 600;
+	min-width: 24px;
+	min-height: 24px;
+}
+
+.single-documents ul.sd-menu > li a:hover span {
+	background: var(--simpledocs-accent-color);
+	color: #fff;
+}
+
+.single-documents ul.sd-submenu {
+    list-style: none;
+    padding: 1em 0 1em 1em;
+    margin-left: 2em;
+    border-left: 1px solid var(--simpledocs-border-color);
+}
+
+.single-documents ul.sd-submenu > li a {
+	font-weight: 500;
+	font-size: 0.95em;  
+	line-height: 2;
+}
+
+.single-documents ul.sd-submenu > li a:hover {
+    border-left: 1px solid var(--simpledocs-accent-color);
+    padding-left: 1em;
+    margin-left: calc(-1em - 1px);
+}
+
+.single-documents ul.sd-submenu > li.active a {
+    border-left: 3px solid var(--simpledocs-accent-color);
+    padding-left: calc(1em - 2px);
+    margin-left: calc(-1em - 2px);
+}
+
+.single-documents ul.sd-menu br,
+.single-documents ul.sd-menu p {
+    display: none;
+}
+
+.sd-menu a {
+	text-decoration: none !important;
+}
